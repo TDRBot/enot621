@@ -11,7 +11,7 @@ if (mascot_homepage == null) {
 	mascot_homepage = localStorage.getItem('mascot');
 }
 
-let mascots_total = ["normal", "rain", "invkiss", "monk", "arti", "rivy", "hunter"];
+let mascots_total = ["normal", "rain", "invkiss", "monk", "arti", "rivy", "hunter", "nerd"];
 let mascots_monthly = ["january", "february", "march", "easter", "may", "june", "july", "august", "september", "october", "november", "december"]
 let mascots_random = [...mascots_total, ...mascots_monthly]
  // Add more mascots as needed
@@ -42,6 +42,10 @@ if (mascot_homepage == "normal" || mascot_homepage == null) { // checking for nu
 	document.getElementById('mascot').classList.add("mascot");
 }
 
+if (mascot_homepage == "dev") {
+	document.getElementById('mascot').classList.add("mascot-dev");
+}
+
 if (mascot_homepage == "rain") {
 	document.getElementById('mascot').classList.add("mascot-rain");
 }
@@ -68,6 +72,10 @@ if (mascot_homepage == "rivy") {
 
 if (mascot_homepage == "hunter") {
 	document.getElementById('mascot').classList.add("mascot-hunter");
+}
+
+if (mascot_homepage == "nerd") {
+	document.getElementById('mascot').classList.add("mascot-nerd");
 }
 
 // MONTHLY MASCOTS

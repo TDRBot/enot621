@@ -6,24 +6,35 @@
 	width: 330px;
 	height: 323px;
 	display: inline-table;
+	background: no-repeat;
 }
 
 .mascot {
 	background-image: url('assets/mascot.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 .mascot:hover {
 	background-image: url('assets/mascot-hover.png');
 }
 
+.mascot-dev {
+	background-image: url('assets/mascot_dev.png');
+}
+
+.mascot-404 {
+	background-image: url('assets/mascot_404.png');
+}
+
+.mascot-418 {
+	background-image: url('assets/mascot_418.png');
+}
+
+.mascot-404:hover {
+	background-image: url('assets/mascot_404_hover.png');
+}
+
 .mascot-rain {
 	background-image: url('assets/mascot_rain.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 .mascot-rain:hover {
@@ -32,9 +43,6 @@
 
 .mascot-invkiss {
 	background-image: url('assets/mascot_invkiss.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 .mascot-invkiss:hover {
@@ -43,9 +51,6 @@
 
 .mascot-monk {
 	background-image: url('assets/mascot_monk.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 .mascot-monk:hover {
@@ -54,9 +59,6 @@
 
 .mascot-easter {
 	background-image: url('assets/mascot_easter.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 .mascot-easter:hover {
@@ -65,9 +67,6 @@
 
 .mascot-arti {
 	background-image: url('assets/mascot_arti.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 .mascot-arti:hover {
@@ -76,9 +75,6 @@
 
 .mascot-rivy {
 	background-image: url('assets/mascot_rivy.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 .mascot-rivy:hover {
@@ -87,9 +83,10 @@
 
 .mascot-hunter {
 	background-image: url('assets/mascot_hunter.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
+}
+
+.mascot-nerd {
+	background-image: url('assets/mascot_nerdinv.png');
 }
 
 /*/------------------------------------ 
@@ -98,79 +95,46 @@
 
 .mascot-january {
 	background-image: url('assets/mascot_january.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 .mascot-february {
 	background-image: url('assets/mascot_february.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 .mascot-march {
 	background-image: url('assets/mascot_march.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 .mascot-may {
 	background-image: url('assets/mascot_may.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 .mascot-june {
 	background-image: url('assets/mascot_june.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 .mascot-july {
 	background-image: url('assets/mascot_july.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 .mascot-august {
 	background-image: url('assets/mascot_august.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 .mascot-september {
 	background-image: url('assets/mascot_september.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 .mascot-october {
 	background-image: url('assets/mascot_october.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 .mascot-november {
 	background-image: url('assets/mascot_november.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 .mascot-december {
 	background-image: url('assets/mascot_december.png');
-	width: 330px;
-	height: 323px;
-	display: inline-table;
 }
 
 
@@ -235,7 +199,10 @@ a:visited {
 
 .topbar {
 	margin-top:19px;
+	padding-bottom: 19px;
 	margin-bottom: 19px;
+	border-bottom: 48px solid transparent;
+	border-image: url('assets/topbar_asethetic.png') 48 repeat;
 }
 
 .comment-section {
@@ -307,4 +274,146 @@ select, option {
 	padding: 5px;
 	border: solid 2px white;
 	font-family: inherit;
+}
+
+.red-text {
+	color: #ff7373;
+}
+
+.orange-text {
+	color: #ffb12b;
+}
+
+.yellow-text {
+	color: #ffff00;
+}
+
+.green-text {
+	color: #4fff61;
+}
+
+.cyan-text {
+	color: #00ffff;
+}
+
+.download-button {
+	width: 80%;
+	text-align: left;
+	padding: 10px;
+}
+
+.guide-email { 
+    background: white;
+    color: black;
+    padding: 10px;
+	padding-left: 20px;
+    border-radius: 40px;
+	max-width: 50%;
+	border: solid 2px black
+}
+
+.guide-email p {
+	margin-block-start: 2px;
+    margin-block-end: 2px;
+}
+
+/*/------------------------------------ 
+   AUTO COMPLETE
+/*/
+
+.search-container {
+	position: relative;
+	width: 70%;
+	margin: auto;
+	text-align: left;
+}
+
+.search-container input {
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.search-suggestions {
+	position: absolute;
+	top: calc(100% + 2px);
+	left: 0;
+	width: 100%;
+	background-color: #001133;
+	border: 2px solid white;
+	box-sizing: border-box;
+	display: none;
+	flex-direction: column;
+	z-index: 1000;
+	overflow: hidden;
+	box-shadow: 0px 4px 8px #00000066;
+}
+
+.search-suggestions.active {
+	display: flex;
+}
+
+.search-suggestion {
+	padding: 7px 10px;
+	cursor: pointer;
+	color: white;
+	background-color: #001133;
+	border-bottom: 1px solid #ffffff33;
+	transition: background-color 0.08s;
+}
+
+.search-suggestion:last-child {
+	border-bottom: none;
+}
+
+.search-suggestion:hover, .search-suggestion.selected {
+	background-color: #003366;
+}
+
+.search-suggestion .tag-match {
+	color: #00ffff;
+	font-weight: bold;
+}
+
+.search-suggestion.negative .tag-match {
+	color: #ff6666;
+}
+
+.search-suggestion .tag-count {
+	float: right;
+	color: #8888bb;
+	font-size: 0.85em;
+	margin-left: 12px;
+}
+
+.search-container button {
+	margin-left: 4px;
+}
+
+.search-container {
+	margin-bottom: 4px;
+}
+
+.search-suggestion.artist .tag-match {
+    color: #cc99ff;
+}
+
+.tag-category {
+    display: inline-block;
+    font-size: 0.7em;
+    margin-left: 10px;
+    color: #00aaaa;
+    opacity: 0.8;
+    vertical-align: middle;
+}
+
+.search-suggestion.artist .tag-category {
+    color: #cc99ff;
+}
+
+.search-suggestion.negative .tag-match {
+    color: #ff6666;
+}
+
+.search-suggestion.negative .tag-category {
+    color: #ff6666;
 }

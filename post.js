@@ -766,17 +766,29 @@ async function loadPost() {
         // Description
         const description = document.createElement("p");
         description.innerHTML = post.Description;
+		
+		// Download Button
+        const downloadbtn = document.createElement("a");
+		downloadbtn.href = "assets/post-images/" + post.Image;
+		downloadbtn.download = "enot621_" + post.Image;
+        downloadbtn.innerHTML = "<button class=\"download-button\"> Download! - " + post.Image + "</button>";
 
         // Source
         const source = document.createElement("p");
         source.innerHTML = "Source: " + post.Source;
+		
+		// Tags
+		const tags = document.createElement("p");
+        tags.innerHTML = "Tags: " + post.Tags;
 
         // Display everything
         postContainer.replaceChildren(
             image,
             separator,
             description,
-            source
+            source,
+			downloadbtn,
+			tags
         );
 
         // Generate random comments

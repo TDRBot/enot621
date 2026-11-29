@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-US">
 	<head>
-		<title>enot621 - Homepage</title>
+		<title>enot621</title>
 		<link rel="stylesheet" href="stylesheet.css">
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,26 +20,29 @@
 			<a href="https://tdrbot.github.io">Main Site</a> &bullet;
 			<a href="https://tdrbot.github.io/projects">Other Sites</a> &bullet;
 			<a href="random.html">Random Post</a> &bullet;
-			<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Invcam</a>
+			<a href="wiki.html">Wiki</a>
 			<a href="user.html"><img class="pfp-topbar" id="pfpUser" src="assets/pfp_surv.png" height="38px"></a>
 		</div>
-		<hr>
 		<div class="center homepage">
 			<div class="mascot-temp" id="mascot"></div>
 			<p id="blurbHomepage"></p>
-			<input style="width: 70%" type="text" id="searchInput" placeholder="Search for Inv... or Saint X Inv..." onkeydown="if(event.key === 'Enter') { searchMods(); }"> <button type="submit" onclick="searchMods();">Search</button>
-			<br>
+			<div class="search-container">
+				<div style="display: flex; gap: 4px;"> 
+					<input style="flex: 1; min-width: 0;" type="text" id="searchInput" placeholder="Search for Inv... or Saint X Inv..." onkeydown="if(event.key === 'Enter') { searchMods(); }" autocomplete="off" onkeydown="handleSearchKeydown(event)" oninput="searchAutocomplete()"> <button type="submit" onclick="searchMods();">Search</button>
+					<div id="searchSuggestions" class="search-suggestions"></div>
+				</div>
+			</div>
 			<p>Don't know what to search? See the guide: <a href="guide-search.html">Searching Guide</a></p>
 			<hr>
 			<div id="modGrid" class="mod-grid"></div>
 			<hr>
 			<p>&copy; TDRP 2026 - This is a normal site for searching up content related to Inv Rain World, or anything else Rain World related.</p>
-			<br>
 			<p>If you own content on here that you'd like to be removed, send an email to <a href="mailto:thedumbrobloxplayer+invtakedown@gmail.com">thedumbrobloxplayer+invtakedown@gmail.com</a></i></p>
 			<a href="privacy.html">Privacy Policy</a> &bullet;
 			<a href="tos.html">Terms of Service</a> &bullet;
 			<a href="disclaimer.html">General Disclaimer</a> &bullet;
-			<a href="https://github.com/TDRBot/enot621">Source Code!!!</a>
+			<a href="https://github.com/TDRBot/enot621">Source Code!!!</a> &bullet;
+			<a href="https://bsky.app/profile/enot.enot621.top">Bluesky</a>
 		</div>
 		<script src="search.js"></script>
 		<script>
@@ -74,7 +77,7 @@
 				"good night, <b><i>gamer...</i></b>",
 				"goodbye, <b><i>gamer...</i></b>",
 				"game over, <b><i>gamer...</i></b>",
-				"rest in piece, <b><i>gamer...</i></b>",
+				"rest in peace, <b><i>gamer...</i></b>",
 				"rest in piss, <b><i>gamer...</i></b>",
 				"?ploo",
 				"<i>looking for little old me? admit it, you missed me~</i>",
@@ -85,7 +88,41 @@
 				"enot vs john wick, who wins?",
 				"X, the everything app got nothing on enot621 (trademarked)",
 				"i can literally write whatever i want",
-				"<a href=\"https://rainworld.miraheze.org/wiki/Inv\">https://rainworld.miraheze.org/wiki/Inv</a>"
+				"<a href=\"https://rainworld.miraheze.org/wiki/Inv\">https://rainworld.miraheze.org/wiki/Inv</a>",
+				"From now on, e621 drools enot621 rules",
+				"Check out our Bluesky: <a href=\"https://bsky.app/profile/enot.enot621.top\" target=\"_blank\">https://bsky.app/profile/enot.enot621.top</a>",
+				"enot621: the game. coming soon?",
+				"enot vs pepsi man",
+				"<img src=\"assets/bskyuser_cool.webp\" width=\"200px\"><br><a href=\"https://bsky.app/profile/gwyndolin07.bsky.social\">winner of the bsky user contest 2026. (real)</a>",
+				"check out Mr Inv Guy on deviant art",
+				"rip deltarunesim.com, too bad im hosting it on enot621.top/deltarune",
+				"we're no strangers to love... you know the rules, and so do i",
+				"Ring ding ding daa baa Baa aramba baa bom baa barooumba<br><br>Wh-wha-what's going on-on?",
+				"歌詞分からね~",
+				"Boom boom boom boom! I want you in my room! We'll spend the night together~!",
+				"enot621 is shutting down after a dmca takedown from e621",
+				"I'm feeling kind of drowsy- FUCK ONE OF MY TIRES EXPLODED GOD DAMNIT",
+				"Back then I listened to your voice 24/7, we were dancing through it all...",
+				"I'm in my pickup cruising like I'm on the autobahn.",
+				"Crack a beer-! My life is so beautiful... (I'm driving a Ford F150!)",
+				"Driving in my car right after a beer. Hey that bump is shaped like a deer.",
+				"\"i want to date saint so badly\" - inv",
+				"\"i want to file a restraining order against inv so badly.\" - saint",
+				"\"why am i here\" - artificer",
+				"ayyyy six seve- NO",
+				"Your dad's my best friend.",
+				"THE DRUMMER WILL SAY \"NO\" AND THEN \"PLEASE.\"",
+				"COLD WATER FELL FROM THE TOP OF THE SKY.",
+				"scrub daddy?",
+				"scrub father?",
+				"high-performance dual-textured household cleaning implement?",
+				"rip rec room",
+				"vrchat had the most avoidable controversy. then they just walked into that shit lmao",
+				"is gta vi actually that cool?",
+				"do robots dream of electric sheep?",
+				"big enot down the lane",
+				"i hate programming this website",
+				"andrew maroon presents enot goes to rubicon"
 			]
 			
 			let random = Math.floor(Math.random() * blurbs.length);
